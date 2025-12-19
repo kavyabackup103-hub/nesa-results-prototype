@@ -1,0 +1,50 @@
+results.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Results Dashboard</h2>
+  <a href="index.html" class="logout">Logout</a>
+</header>
+
+<main>
+  <input type="text" placeholder="Search subject..." class="search">
+
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Subject</th>
+        <th>Mark</th>
+        <th>Band</th>
+      </tr>
+      <tr>
+        <td>Biology</td>
+        <td>90</td>
+        <td>Band 6</td>
+      </tr>
+      <tr>
+        <td>Business Studies</td>
+        <td>93</td>
+        <td>Band 6</td>
+      </tr>
+      <tr>
+        <td>English Standard</td>
+        <td>85</td>
+        <td>Band 5</td>
+      </tr>
+    </table>
+  </div>
+
+  <button class="btn full">Download PDF</button>
+</main>
+
+</body>
+</html>
